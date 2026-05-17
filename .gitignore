@@ -1,0 +1,22 @@
+# Binaries
+server
+bin/
+
+# Dependencies
+go.sum
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+coverage.txt
+
+# Docker
+.dockerignore

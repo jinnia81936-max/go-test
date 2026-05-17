@@ -1,0 +1,17 @@
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> github.com/your-username/your-project/internal/handlers.HealthCheck (4 handlers)
+[GIN-debug] GET    /api/v1/example           --> github.com/your-username/your-project/internal/handlers.ExampleHandler (4 handlers)
+[GIN-debug] POST   /api/v1/example           --> github.com/your-username/your-project/internal/handlers.CreateExampleHandler (4 handlers)
+2026/05/17 09:21:16 Server starting on port 8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+2026/05/17 09:21:26 [GET] /health 200 75.5µs
+[GIN] 2026/05/17 - 09:21:26 | 200 |     123.584µs |             ::1 | GET      "/health"
+2026/05/17 09:21:26 [GET] /api/v1/example 200 80.042µs
+[GIN] 2026/05/17 - 09:21:26 | 200 |     106.208µs |             ::1 | GET      "/api/v1/example"
